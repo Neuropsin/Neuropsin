@@ -3,9 +3,4 @@
 <h3 align="center"> B.Sc. student in <strong>Hardware and Software for Control and Information Systems</strong><br>
   Research interests: Computational Neuroscience & Optogenetics 🧠⚡<br> </h3>
 
-<table>
-  <tr>
-    <td><img src="metrics.isocalendar.svg" alt="Isometric calendar" /></td>
-    <td><a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neuropsin" /></a></td>
-  </tr>
-</table>
+ 
